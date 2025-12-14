@@ -1,30 +1,40 @@
 # Prince
 
-👨‍💻 **Profile:**  
-Programmer • IT Contractor
+## GitHub Stats
 
-🎓 **Education:**  
-- Bachelor of Science in Information Technology: Graduated  
-- Master in Information Technology: Ongoing
+![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=prince-i&show_icons=true&theme=dark)
 
-💡 **Industry Knowledge:**  
-- DATA MANAGEMENT  
-- PROGRAMMING  
-- PROJECT AND IT MANAGEMENT  
-- IT OPERATIONS AND INFRASTRUCTURE  
-- TECHNICAL SUPPORT  
-- TECHNICAL DOCUMENTATION 
+**Profile:**  
+Programmer • ETL Developer
 
-### 🚀 **What I Do**
+**Education:**  
+- Bachelor of Science in Information Technology: ![Graduated](https://img.shields.io/badge/Graduated-green)  
+- Master in Information Technology: ![Ongoing](https://img.shields.io/badge/Ongoing-yellow)
+
+**Industry Knowledge:**  
+- Data Management  
+- Project and IT Management  
+- IT Operations and Infrastructure
+
+**Skills:**  
+- Programming & Code Analysis  
+- Data Analysis  
+- Research & Technical Documentation  
+- Design Thinking  
+- Technical Support
+
+## What I Do
 
 I’ve led development teams and supported projects in:  
-- Web Programming
-- Digital transformation
+- Web Programming  
+- Digital Transformation  
 - Automation and Data
 
 I deliver:  
-- Web Applications / MIS
-- IT consulting
+- Web Applications  
+- Desktop Applications (VB .Net)  
+- IT Consulting
+- Data Management
 
-If you’re seeking a **reliable IT professional** to enhance systems, automate workflows, or deliver expert solutions, I’m here to help.  
-**Let’s collaborate to drive innovation and boost efficiency in your tech initiatives.**
+If you’re seeking a reliable IT professional to enhance systems, automate workflows, or deliver expert solutions, I’m here to help.  
+Let’s collaborate to drive innovation and boost efficiency in your tech initiatives.
