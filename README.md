@@ -1,40 +1,16 @@
-# Prince
+# `prince-i` // Prince Arce
 
-## GitHub Stats
+> *“Technology is a useful servant but a dangerous master.”* — Christian Lous Lange
 
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=prince-i&show_icons=true&theme=dark)
+**Software Engineer • Systems & Data Analyst • IT Networking & Ops**
 
-**Profile:**  
-Programmer • ETL Developer
+Building secure, scalable systems, automating complex workflows, and bridging software engineering with resilient infrastructure.
 
-**Education:**  
-- Bachelor of Science in Information Technology: ![Graduated](https://img.shields.io/badge/Graduated-green)  
-- Master in Information Technology: ![Ongoing](https://img.shields.io/badge/Ongoing-yellow)
+### ⚡ Focus Areas
+* **Systems & Web:** Full-lifecycle engineering, debugging, & performance optimization
+* **Data & Automation:** Actionable analytics & streamlined operational pipelines
+* **Infra & Ops:** IT networking, system resilience, & digital transformation
 
-**Industry Knowledge:**  
-- Data Management  
-- Project and IT Management  
-- IT Operations and Infrastructure
-
-**Skills:**  
-- Programming & Code Analysis  
-- Data Analysis  
-- Research & Technical Documentation  
-- Design Thinking  
-- Technical Support
-
-## What I Do
-
-I’ve led development teams and supported projects in:  
-- Web Programming  
-- Digital Transformation  
-- Automation and Data
-
-I deliver:  
-- Web Applications  
-- Desktop Applications (VB .Net)  
-- IT Consulting
-- Data Management
-
-If you’re seeking a reliable IT professional to enhance systems, automate workflows, or deliver expert solutions, I’m here to help.  
-Let’s collaborate to drive innovation and boost efficiency in your tech initiatives.
+### 🔗 Connect
+* **Terminal & Portfolio:** [prince-i.github.io](https://prince-i.github.io/)
+* **Venture:** Erin Tech & Business Solutions
