@@ -2,7 +2,7 @@
 
 > *“Technology is a useful servant but a dangerous master.”* — Christian Lous Lange
 
-**Software Engineer • Systems & Data Analyst • IT Networking & Ops**
+**Programmer • Computer Vision Engineer • IT Technician**
 
 Building secure, scalable systems, automating complex workflows, and bridging software engineering with resilient infrastructure.
 
