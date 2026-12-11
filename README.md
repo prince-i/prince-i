@@ -14,11 +14,6 @@ Building secure, scalable systems, automating complex workflows, and bridging so
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=prince-i&show_icons=true&theme=github_dark&hide_border=true&count_private=false" alt="Prince Arce's GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prince-i&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=prince-i&theme=github-dark&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
